@@ -1,0 +1,22 @@
+# Gradle & build
+.gradle/
+build/
+out/
+
+# IDE files
+.idea/
+*.iml
+.kotlin/
+
+# Fabric run directory
+run/
+
+# MacOS
+.DS_Store
+
+# Logs
+*.log
+
+# Generated config caches
+.fabric/
+
