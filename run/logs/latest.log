@@ -1,0 +1,78 @@
+[18:11:37] [ServerMain/INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.9+10-LTS; Amazon.com Inc. Corretto-21.0.9.10.1) on Mac OS X 26.1 (aarch64)
+[18:11:37] [ServerMain/INFO]: [bootstrap] Loading Paper 1.21.5-114-ver/1.21.5@a1b3058 (2025-06-18T10:59:02Z) for Minecraft 1.21.5
+[18:11:38] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[18:11:38] [ServerMain/INFO]: [PluginInitializerManager] Initialized 1 plugin
+[18:11:38] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (1):
+ - marzipancraft (1.0-SNAPSHOT)
+[18:11:40] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[18:11:41] [ServerMain/INFO]: Loaded 1373 recipes
+[18:11:41] [ServerMain/INFO]: Loaded 1484 advancements
+[18:11:41] [Server thread/INFO]: Starting minecraft server version 1.21.5
+[18:11:41] [Server thread/INFO]: Loading properties
+[18:11:41] [Server thread/INFO]: This server is running Paper version 1.21.5-114-ver/1.21.5@a1b3058 (2025-06-18T10:59:02Z) (Implementing API version 1.21.5-R0.1-SNAPSHOT)
+[18:11:41] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[18:11:41] [Server thread/INFO]: Using 4 threads for Netty based IO
+[18:11:41] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[18:11:41] [Server thread/INFO]: [MoonriseCommon] Paper is using 2 worker threads, 1 I/O threads
+[18:11:41] [Server thread/INFO]: [ChunkTaskScheduler] Chunk system is using population gen parallelism: true
+[18:11:41] [Server thread/INFO]: Default game type: SURVIVAL
+[18:11:41] [Server thread/INFO]: Generating keypair
+[18:11:41] [Server thread/INFO]: Starting Minecraft server on *:25565
+[18:11:41] [Server thread/INFO]: Using default channel type
+[18:11:41] [Server thread/INFO]: Paper: Using libdeflate (macOS ARM64 / Apple Silicon) compression from Velocity.
+[18:11:41] [Server thread/INFO]: Paper: Using native (macOS ARM64 / Apple Silicon) cipher from Velocity.
+[18:11:41] [Server thread/INFO]: [marzipancraft] Loading server plugin marzipancraft v1.0-SNAPSHOT
+[18:11:41] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[18:11:41] [Server thread/INFO]: Preparing level "world"
+[18:11:42] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[18:11:42] [Server thread/INFO]: Preparing spawn area: 0%
+[18:11:42] [Server thread/INFO]: Time elapsed: 415 ms
+[18:11:42] [Server thread/INFO]: Preparing start region for dimension minecraft:the_nether
+[18:11:42] [Server thread/INFO]: Preparing spawn area: 0%
+[18:11:42] [Server thread/INFO]: Time elapsed: 61 ms
+[18:11:42] [Server thread/INFO]: Preparing start region for dimension minecraft:the_end
+[18:11:42] [Server thread/INFO]: Preparing spawn area: 0%
+[18:11:42] [Server thread/INFO]: Time elapsed: 32 ms
+[18:11:42] [Server thread/INFO]: [marzipancraft] Enabling marzipancraft v1.0-SNAPSHOT
+[18:11:42] [Server thread/INFO]: [spark] Starting background profiler...
+[18:11:43] [Server thread/INFO]: Done preparing level "world" (1.205s)
+[18:11:43] [Server thread/INFO]: Running delayed init tasks
+[18:11:43] [Server thread/INFO]: Done (6.298s)! For help, type "help"
+[18:12:03] [User Authenticator #0/INFO]: UUID of player marzipan99 is f2ebf4ff-5691-41bf-b239-a78bcdbdfc3b
+[18:12:04] [Server thread/INFO]: marzipan99 joined the game
+[18:12:04] [Server thread/INFO]: marzipan99[/127.0.0.1:64109] logged in with entity id 91 at ([world]180.27287442370562, 67.0, 26.708893546686326)
+[18:14:03] [Server thread/INFO]: marzipan99 lost connection: Disconnected
+[18:14:03] [Server thread/INFO]: marzipan99 left the game
+[18:14:27] [Server thread/INFO]: Stopping server
+[18:14:27] [Server thread/INFO]: [marzipancraft] Disabling marzipancraft v1.0-SNAPSHOT
+[18:14:27] [Server thread/INFO]: Saving players
+[18:14:27] [Server thread/INFO]: Saving worlds
+[18:14:27] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[18:14:27] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world'
+[18:14:27] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world'
+[18:14:27] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world'
+[18:14:27] [Server thread/INFO]: [ChunkHolderManager] Saved 782 block chunks, 752 entity chunks, 0 poi chunks in world 'world' in 0.50s
+[18:14:27] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world'
+[18:14:27] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world'
+[18:14:27] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_nether]'/minecraft:the_nether
+[18:14:27] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_nether'
+[18:14:27] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_nether'
+[18:14:27] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_nether'
+[18:14:27] [Server thread/INFO]: [ChunkHolderManager] Saved 49 block chunks, 49 entity chunks, 0 poi chunks in world 'world_nether' in 0.04s
+[18:14:27] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world_nether'
+[18:14:27] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world_nether'
+[18:14:27] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_the_end]'/minecraft:the_end
+[18:14:27] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_the_end'
+[18:14:27] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_the_end'
+[18:14:27] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_the_end'
+[18:14:27] [Server thread/INFO]: [ChunkHolderManager] Saved 49 block chunks, 49 entity chunks, 0 poi chunks in world 'world_the_end' in 0.04s
+[18:14:27] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world_the_end'
+[18:14:27] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world_the_end'
+[18:14:27] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[18:14:27] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[18:14:27] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[18:14:27] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[18:14:27] [Server thread/INFO]: Waiting for all RegionFile I/O tasks to complete...
+[18:14:27] [Server thread/INFO]: All RegionFile I/O tasks to complete
+[18:14:27] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
+[18:14:27] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...
